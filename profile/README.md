@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/FebruaryThirty/.github/main/assets/logo.png" alt="FebruaryThirty logo: a calendar page showing February 30" width="128">
+
 # FebruaryThirty
 
 **Home automation built around a Raspberry Pi and Home Assistant.**
